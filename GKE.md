@@ -7,11 +7,11 @@ Duration: 5:00
 * Login into the Cloud Console: https://console.cloud.google.com/ with the provided credentials.
 * Make sure you select the project springio16-XXXX that was pre-created for you.
 
-!(Image 1)[/gke_01.png]
+![Image 1](/gke_01.png)
 
 * __Very Important__ - Visit each of these pages to kick-off some initial setup behind the scenes, such as enabling the Compute Engine API, and the Container Engine API:
 
-!(Image 2)[/gke_02.png]
+![Image 2](/gke_02.png)
 
 * Compute → Compute Engine → VM Instances
 * Compute → Container Engine → Container cluster
