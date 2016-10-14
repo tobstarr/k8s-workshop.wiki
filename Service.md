@@ -3,6 +3,8 @@ Service definiton, that handles the network connections.
 1. Replace the serviceName
 2. Ensuere the targetPort is the same as in the deployment
 
+
+`touch <serviceName>-service.yml`
 ```
 apiVersion: v1
 kind: Service
