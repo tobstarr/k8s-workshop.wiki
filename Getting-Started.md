@@ -1,4 +1,4 @@
-## Docker Installation
+## Download Docker
 
 Link: https://docs.docker.com/engine/installation/mac/
 
