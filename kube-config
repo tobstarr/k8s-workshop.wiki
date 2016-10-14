@@ -1,0 +1,23 @@
+apiVersion: v1
+clusters:
+- cluster:
+    certificate-authority-data: REDACTED
+    server: https://146.148.17.63
+  name: gke_stylelounge-v1_europe-west1-b_alpha-cluster
+contexts:
+- context:
+    cluster: gke_stylelounge-v1_europe-west1-b_alpha-cluster
+    user: gke_stylelounge-v1_europe-west1-b_alpha-cluster
+  name: gke_stylelounge-v1_europe-west1-b_alpha-cluster
+- context:
+    cluster: gke_stylelounge-v1_europe-west1-c_live-europe-west1-c
+    user: gke_stylelounge-v1_europe-west1-c_live-europe-west1-c
+  name: gke_stylelounge-v1_europe-west1-c_live-europe-west1-c
+current-context: gke_stylelounge-v1_europe-west1-b_alpha-cluster
+kind: Config
+preferences: {}
+users:
+- name: gke_stylelounge-v1_europe-west1-b_alpha-cluster
+  user:
+    password: 92N6Ockrd0vVyS7O
+    username: admin

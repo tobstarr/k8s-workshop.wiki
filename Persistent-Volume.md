@@ -2,7 +2,7 @@ We start by creating a persistent disk on gce.
 
 
 This can be done via gcloud (Replace serviceName):
-`gcloud compute disks create --size=100GB --zone=europe-west1-b <serviceName>-disk`
+`gcloud compute disks create --size=100GB <serviceName>-disk`
 
 Now merge the following to your deployment:
 
